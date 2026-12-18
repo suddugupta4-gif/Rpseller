@@ -1,0 +1,6 @@
+{
+  "name": "Greenline Ledger",
+  "description": "In-game GTA RP business tracker for teams selling to gangs and civilians, with profit analytics, seller leaderboards, and Cloudflare D1 support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
